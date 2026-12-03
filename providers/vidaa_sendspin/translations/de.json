@@ -1,0 +1,10 @@
+{
+  "config_entries": {
+    "player_url": {
+      "label": "Auf dem VIDAA-Fernseher öffnen: {0}"
+    }
+  },
+  "manifest": {
+    "description": "Stellt einen Sendspin-Webplayer für VIDAA-Fernseher über den Stream-Server von Music Assistant bereit, so wird der Fernseher zu einem synchronen Lautsprecher mit Wiedergabeanzeige."
+  }
+}

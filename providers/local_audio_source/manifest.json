@@ -1,0 +1,16 @@
+{
+  "type": "plugin",
+  "domain": "local_audio_source",
+  "stage": "beta",
+  "name": "Local Audio Source",
+  "description": "Pipe realtime audio from a PulseAudio/PipeWire capture source (e.g. Bluetooth receiver or line-in) to any Music Assistant player, optionally with the now-playing info of a Home Assistant media player.",
+  "codeowners": [
+    "@meiser79"
+  ],
+  "provides": [
+    "audio_source"
+  ],
+  "requirements": [],
+  "documentation": "https://github.com/meiser79/ma-custom-providers/tree/main/providers/local_audio_source#readme",
+  "multi_instance": true
+}
