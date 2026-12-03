@@ -1,0 +1,35 @@
+configuration:
+  repository:
+    name: GitHub repository
+    description: >-
+      The repository (owner/name) whose providers/ folder is installed. Empty installs only
+      the providers of the local folder.
+  ref:
+    name: Branch, tag or commit
+    description: What to install from the repository, e.g. main or a release tag.
+  providers:
+    name: Providers
+    description: >-
+      The providers to install, by domain (e.g. http_stream_player). Empty installs every
+      provider of the repository.
+  update_interval_hours:
+    name: Check for updates every (hours)
+    description: >-
+      How often to download the repository again; the providers are reinstalled (and Music
+      Assistant restarted) only when they changed. 0 checks only when the app starts.
+  ma_container:
+    name: Music Assistant container
+    description: >-
+      The Docker container of Music Assistant. Leave empty to find the Music Assistant app by
+      itself.
+  local_folder:
+    name: Local folder
+    description: >-
+      A folder under /share with more providers, one subfolder with a manifest.json each, e.g.
+      /share/music_assistant/providers. They are installed in addition to those of the
+      repository (and replace one of the same name) and checked for changes every minute.
+  ignore_version:
+    name: Ignore the Music Assistant version
+    description: >-
+      Install even when Music Assistant is older than 2.11. Providers that need 2.11 then fail
+      to load; use this for your own providers in the local folder.

@@ -1,0 +1,14 @@
+{
+  "type": "plugin",
+  "domain": "vidaa_sendspin",
+  "name": "VIDAA Sendspin",
+  "description": "Serve a Sendspin web player for VIDAA TVs from the Music Assistant stream server, so the TV becomes a synchronized speaker with a Now Playing screen.",
+  "codeowners": [
+    "@meiser79"
+  ],
+  "requirements": [],
+  "documentation": "https://github.com/meiser79/ma-custom-providers/tree/main/providers/vidaa_sendspin#readme",
+  "multi_instance": false,
+  "depends_on": "sendspin",
+  "stage": "beta"
+}

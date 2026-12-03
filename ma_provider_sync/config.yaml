@@ -1,0 +1,31 @@
+name: "MA Provider Sync"
+description: "Installs the providers of meiser79/ma-custom-providers and of a local folder into Music Assistant 2.11+, and again after every container restart."
+version: "1.0.0"
+slug: ma_provider_sync
+url: "https://github.com/meiser79/ma-custom-providers/tree/main/ma_provider_sync"
+init: false
+boot: auto
+docker_api: true
+map:
+  - type: share
+    read_only: true
+arch:
+  - aarch64
+  - amd64
+options:
+  repository: meiser79/ma-custom-providers
+  ref: main
+  providers: []
+  update_interval_hours: 24
+  ma_container: ""
+  local_folder: ""
+  ignore_version: false
+schema:
+  repository: str?
+  ref: str
+  providers:
+    - str
+  update_interval_hours: int(0,)
+  ma_container: str?
+  local_folder: str?
+  ignore_version: bool

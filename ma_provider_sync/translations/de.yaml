@@ -1,0 +1,36 @@
+configuration:
+  repository:
+    name: GitHub-Repository
+    description: >-
+      Das Repository (Besitzer/Name), dessen Ordner providers/ installiert wird. Leer
+      installiert nur die Provider des lokalen Ordners.
+  ref:
+    name: Branch, Tag oder Commit
+    description: Was aus dem Repository installiert wird, z. B. main oder ein Release-Tag.
+  providers:
+    name: Provider
+    description: >-
+      Die zu installierenden Provider, nach Domain (z. B. http_stream_player). Leer
+      installiert alle Provider des Repositorys.
+  update_interval_hours:
+    name: Auf Updates prüfen alle (Stunden)
+    description: >-
+      Wie oft das Repository erneut geladen wird; die Provider werden nur neu installiert
+      (und Music Assistant neu gestartet), wenn sie sich geändert haben. 0 prüft nur beim
+      Start der App.
+  ma_container:
+    name: Music-Assistant-Container
+    description: >-
+      Der Docker-Container von Music Assistant. Leer lassen, um die Music-Assistant-App
+      automatisch zu finden.
+  local_folder:
+    name: Lokaler Ordner
+    description: >-
+      Ein Ordner unter /share mit weiteren Providern, je ein Unterordner mit manifest.json,
+      z. B. /share/music_assistant/providers. Sie werden zusätzlich zu denen des Repositorys
+      installiert (und ersetzen einen gleichnamigen) und jede Minute auf Änderungen geprüft.
+  ignore_version:
+    name: Version von Music Assistant ignorieren
+    description: >-
+      Auch installieren, wenn Music Assistant älter als 2.11 ist. Provider, die 2.11 brauchen,
+      laden dann nicht; gedacht für eigene Provider im lokalen Ordner.

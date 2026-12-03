@@ -1,0 +1,10 @@
+{
+  "config_entries": {
+    "player_url": {
+      "label": "Open on the VIDAA TV: {0}"
+    }
+  },
+  "manifest": {
+    "description": "Serve a Sendspin web player for VIDAA TVs from the Music Assistant stream server, so the TV becomes a synchronized speaker with a Now Playing screen."
+  }
+}
