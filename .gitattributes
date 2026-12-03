@@ -1,0 +1,4 @@
+# Left out of the GitHub archive, which the community catalog and the MA Provider Sync
+# install from: the source of the VIDAA Sendspin web player, built into its www/ folder.
+providers/vidaa_sendspin/web export-ignore
+providers/vidaa_sendspin/web/** export-ignore
