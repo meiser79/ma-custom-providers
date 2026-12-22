@@ -49,6 +49,8 @@ jobs:
       matrix:
         folder:
           - providers/local_audio_source
+          - providers/teddycloud_cfw
+          - providers/teddycloud_cfw_player
           - providers/vidaa_sendspin
     uses: music-assistant/community-catalog/.github/workflows/check-provider.yml@main
     with:

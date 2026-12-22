@@ -1,0 +1,147 @@
+{
+  "config_entries": {
+    "label": {
+      "label": "Connect Music Assistant to your self-hosted TeddyCloud server to browse and stream the audio from your own Tonies as audiobooks. If you have turned on the login for the TeddyCloud web interface, also enter the username and password of a TeddyCloud user."
+    },
+    "url": {
+      "label": "Server",
+      "description": "The base URL of your TeddyCloud server, for example http://teddycloud.local, http://192.168.1.50 or https://teddycloud.example.com"
+    },
+    "username": {
+      "label": "[%key:common::config_entries::username::label%]",
+      "description": "Only needed when the login for the TeddyCloud web interface is turned on."
+    },
+    "password": {
+      "label": "[%key:common::config_entries::password::label%]",
+      "description": "Only needed when the login for the TeddyCloud web interface is turned on."
+    },
+    "verify_ssl": {
+      "label": "[%key:common::config_entries::verify_ssl::label%]",
+      "description": "[%key:common::config_entries::verify_ssl::description%]"
+    },
+    "music_sources": {
+      "label": "Music sources for the tonies",
+      "description": "The music sources whose music and podcasts can be put on creative tonies. Leave it empty to allow all."
+    }
+  },
+  "manifest": {
+    "description": "Audiobooks from your self-hosted TeddyCloud (Toniebox), the connection for the TeddyCloud CFW Player, and a page to put music and podcasts on tonies."
+  },
+  "errors": {
+    "login_failed": "Could not connect to TeddyCloud at {0}. Check that the server URL includes the correct scheme (http:// or https://) and port.",
+    "auth_required": "TeddyCloud at {0} requires a login. Enter the username and password of a TeddyCloud user.",
+    "invalid_credentials": "TeddyCloud at {0} rejected the username or password.",
+    "login_rate_limited": "TeddyCloud at {0} blocks logins for a while after too many failed attempts. Try again in 10 minutes.",
+    "unreachable": "TeddyCloud could not be reached: {0}",
+    "no_tonies": "TeddyCloud knows no tonie yet. Place a tonie on a Toniebox connected to it first.",
+    "no_tracks": "{0} has nothing playable.",
+    "no_chapters": "{0} would have no chapters. Add tracks first.",
+    "too_many_chapters": "{0} would have {1} chapters, but a tonie holds at most {2}.",
+    "saving": "{0} is being saved. Wait until saving is done.",
+    "draft_changed": "The draft was changed in the meantime. It shows the current state now.",
+    "tempo_range": "The tempo must be between 1.0 and {0}.",
+    "not_a_track": "{0} is not a track.",
+    "changed_elsewhere": "The content of {0} was changed elsewhere in the meantime. Check the draft and save again.",
+    "could_not_read": "{0} could not be read.",
+    "upload_failed": "TeddyCloud could not encode the content: {0}",
+    "assign_failed": "TeddyCloud could not assign the content to the tonie: {0}",
+    "save_failed": "Saving failed: {0}",
+    "choose_episodes": "{0} is a podcast: open it and add its episodes.",
+    "not_usable": "None of your music sources has {0}."
+  },
+  "menu_actions": {
+    "add": {
+      "label": "Add to tonie"
+    }
+  },
+  "page": {
+    "label": "Tonies"
+  },
+  "config_actions": {
+    "added": "Added {0} item(s) to the draft of {1}. Check and save it on the page \"Tonies\".",
+    "added_some": "Added {0} item(s) to the draft of {1}, left out {2} none of your music sources has. Check and save it on the page \"Tonies\"."
+  },
+  "page_texts": {
+    "title": "Tonies",
+    "subtitle": "Put music, audiobooks and podcast episodes on your tonies through TeddyCloud. Changes stay in a draft until you save.",
+    "refresh": "Reload from TeddyCloud",
+    "connecting": "Connecting to TeddyCloud…",
+    "no_tonies": "TeddyCloud knows no tonie yet.",
+    "expired": "This page has expired. Open it again from the main menu of Music Assistant.",
+    "scroll_left": "Scroll left",
+    "scroll_right": "Scroll right",
+    "card": {
+      "converting": "being converted",
+      "usage": "{0} of {1} min",
+      "length": "{0} min",
+      "saving": "saving",
+      "failed": "failed",
+      "changed": "changed"
+    },
+    "library": {
+      "title": "Library",
+      "album": "Albums",
+      "playlist": "Playlists",
+      "artist": "Artists",
+      "track": "Tracks",
+      "search": "Search your library",
+      "back": "Back",
+      "add": "Add {0} to the tonie",
+      "add_all": "Add all",
+      "empty": "Nothing here",
+      "more": "Load more",
+      "audiobook": "Audiobooks",
+      "podcast": "Podcasts",
+      "catalog": "Found in the catalogs, not in your library"
+    },
+    "draft": {
+      "capacity": "{0} of {1} min · {2} of {3} chapters",
+      "length": "{0} · {1} of {2} chapters",
+      "chapter": "Chapter {0}",
+      "new": "new",
+      "transcoding": "converting",
+      "empty": "No chapters yet. Add tracks from the library.",
+      "discard": "Discard",
+      "save": "Save",
+      "select": "Select {0}",
+      "move_up": "Move up",
+      "move_down": "Move down",
+      "rename": "Rename",
+      "rename_title": "Rename chapter",
+      "remove": "Remove",
+      "cancel": "Cancel"
+    },
+    "selection": {
+      "all": "Select all",
+      "count": "{0} selected",
+      "hint": "Click selects, Ctrl adds, Shift selects a range"
+    },
+    "tempo": {
+      "label": "Tempo of new tracks",
+      "normal": "normal",
+      "faster": "+{0} % faster",
+      "fit": "Fits at +{0} %",
+      "too_long": "Too long, even at +{0} %"
+    },
+    "status": {
+      "queued": "Waiting to save…",
+      "measuring": "Reading {0} of {1}: {2}",
+      "uploading": "Encoding {0} of {1}: {2}",
+      "assigning": "Assigning the content to the tonie…",
+      "failed": "Saving failed: {0}",
+      "saved": "Saved",
+      "changed": "Not saved yet · {0} new"
+    },
+    "toast": {
+      "added": "Added {0} item(s) to the draft of {1}",
+      "skipped": "Left out {0} item(s) none of your music sources has",
+      "discarded": "Changes discarded",
+      "saving": "Saving started",
+      "saved": "Saved. The Toniebox loads it at its next sync: restart the box, or with the custom firmware hold an ear for 3 seconds, then place the tonie.",
+      "refreshed": "Tonies reloaded",
+      "conflict": "The draft was changed elsewhere in the meantime. It shows the current state now."
+    },
+    "search_tonies": "Search tonies",
+    "no_match": "No tonie matches the search."
+  }
+}

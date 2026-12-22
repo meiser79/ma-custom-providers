@@ -1,0 +1,31 @@
+{
+  "config_entries": {
+    "label": {
+      "label": "Control the Tonieboxes with the custom firmware that are connected to your TeddyCloud. TeddyCloud needs CFW support (github.com/Oaradla/teddycloud_cfw) with the CFW support and the remote control switched on."
+    },
+    "teddycloud_instance": {
+      "label": "TeddyCloud server",
+      "description": "The TeddyCloud CFW music provider whose server and login are used to reach the boxes."
+    }
+  },
+  "manifest": {
+    "description": "Control Tonieboxes with the custom firmware through a TeddyCloud with CFW support."
+  },
+  "setup_flow": {
+    "user": {
+      "title": "Set up TeddyCloud CFW Player",
+      "description": "Pick the TeddyCloud server your Tonieboxes are connected to."
+    },
+    "abort": {
+      "no_teddycloud": "Set up the TeddyCloud CFW music provider first: the Tonieboxes are reached through its server and login."
+    }
+  },
+  "errors": {
+    "teddycloud_unavailable": "The TeddyCloud CFW music provider these Tonieboxes are reached through is not available.",
+    "command_failed": "{0}: {1}",
+    "not_streamable": "{0} only plays TeddyCloud tonies, podcast feeds and your own files, not {1}.",
+    "stream_forbidden": "{0}: only a TeddyCloud admin may stream to a box. Use the login of an admin in the TeddyCloud CFW music provider.",
+    "box_busy": "{0} did not stop what it plays, so it cannot start something else.",
+    "play_refused": "{0} did not start playing. Take any figure off the box, or try again in a moment."
+  }
+}

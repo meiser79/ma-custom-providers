@@ -52,7 +52,7 @@ timeout = 120
 platform = "linux"
 python_version = "3.14"
 files = ["."]
-exclude = ['^\.venv/']
+exclude = ['^\.venv/', '^tests/common\.py$']
 ignore_missing_imports = true
 check_untyped_defs = true
 disable_error_code = [
@@ -89,6 +89,8 @@ warn_unused_ignores = true
 [tool.ruff]
 line-length = 100
 target-version = "py314"
+# a copy of the server's test helpers, kept as the server has it
+extend-exclude = ["tests/common.py"]
 
 [tool.ruff.per-file-target-version]
 # runs on the Python of the app's Alpine image
@@ -135,6 +137,9 @@ convention = "pep257"
 "scripts/**" = ["INP001", "T201"]
 # the scripts of the Home Assistant app, not a package
 "ma_provider_sync/**" = ["INP001"]
+# the tests of the TeddyCloud providers, as in the server: they drive the providers' private
+# helpers and use made-up tokens and passwords as fixtures
+"tests/test_teddycloud_*.py" = ["FBT001", "FBT002", "FBT003", "S105", "SLF001"]
 
 [tool.ruff.lint.flake8-pytest-style]
 fixture-parentheses = false

@@ -5,6 +5,8 @@ Custom providers for [Music Assistant](https://music-assistant.io) 2.11 and newe
 | Provider | Type | What it does |
 |---|---|---|
 | [Local Audio Source](providers/local_audio_source#readme) | plugin | Plays a PulseAudio/PipeWire capture source (line-in, Bluetooth receiver, microphone, …) in realtime on any player, optionally with the now-playing info of a Home Assistant media player. |
+| [TeddyCloud CFW](providers/teddycloud_cfw#readme) | music | A fork of the built-in TeddyCloud provider: the audiobooks of your own Tonies from a self-hosted TeddyCloud, with the API the TeddyCloud CFW Player uses. |
+| [TeddyCloud CFW Player](providers/teddycloud_cfw_player#readme) | player | Tonieboxes with the custom firmware as players, controlled through a TeddyCloud with CFW support. |
 | [VIDAA Sendspin](providers/vidaa_sendspin#readme) | plugin | Serves a Sendspin web player for VIDAA TVs, so the TV becomes a synchronized speaker with a Now Playing screen. |
 
 **Status:** beta. The providers are not part of the official Music Assistant distribution and are

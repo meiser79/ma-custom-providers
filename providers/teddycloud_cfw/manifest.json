@@ -1,0 +1,42 @@
+{
+  "type": "music",
+  "domain": "teddycloud_cfw",
+  "stage": "beta",
+  "name": "TeddyCloud CFW",
+  "description": "Audiobooks from your self-hosted TeddyCloud (Toniebox), the connection for the TeddyCloud CFW Player, and a page to put music and podcasts on tonies.",
+  "codeowners": [
+    "@meiser79"
+  ],
+  "provides": [
+    "audiobook"
+  ],
+  "credits": [
+    "[TeddyCloud with CFW support](https://github.com/Oaradla/teddycloud_cfw)",
+    "[Toniebox custom firmware](https://github.com/Oaradla/Hackiebox1_CFW)"
+  ],
+  "requirements": [],
+  "documentation": "https://github.com/meiser79/ma-custom-providers/tree/main/providers/teddycloud_cfw#readme",
+  "support_url": "https://github.com/meiser79/ma-custom-providers/issues",
+  "multi_instance": true,
+  "menu_actions": [
+    {
+      "id": "add",
+      "label": "Add to tonie",
+      "media_types": [
+        "album",
+        "artist",
+        "playlist",
+        "track",
+        "audiobook",
+        "podcast_episode"
+      ],
+      "scope": "library.write",
+      "icon": "mdi-toy-brick-plus"
+    }
+  ],
+  "page": {
+    "label": "Tonies",
+    "scope": "library.write",
+    "icon": "mdi-toy-brick"
+  }
+}

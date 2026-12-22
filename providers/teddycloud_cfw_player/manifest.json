@@ -1,0 +1,15 @@
+{
+  "type": "player",
+  "domain": "teddycloud_cfw_player",
+  "stage": "beta",
+  "name": "TeddyCloud CFW Player",
+  "description": "Control Tonieboxes with the custom firmware through a TeddyCloud with CFW support.",
+  "codeowners": [
+    "@meiser79"
+  ],
+  "requirements": [],
+  "documentation": "https://github.com/meiser79/ma-custom-providers/tree/main/providers/teddycloud_cfw_player#readme",
+  "support_url": "https://github.com/meiser79/ma-custom-providers/issues",
+  "depends_on": "teddycloud_cfw",
+  "multi_instance": true
+}

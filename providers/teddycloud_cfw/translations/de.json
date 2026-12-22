@@ -1,0 +1,141 @@
+{
+  "config_entries": {
+    "label": {
+      "label": "Verbinde Music Assistant mit deinem selbst gehosteten TeddyCloud-Server, um die Audiodateien deiner eigenen Tonies zu durchsuchen und als Hörbücher abzuspielen. Wenn du die Anmeldung für die TeddyCloud-Weboberfläche eingeschaltet hast, gib auch den Benutzernamen und das Passwort eines TeddyCloud-Benutzers ein."
+    },
+    "url": {
+      "label": "Server",
+      "description": "Die Basis-URL deines TeddyCloud-Servers, zum Beispiel http://teddycloud.local, http://192.168.1.50 oder https://teddycloud.example.com"
+    },
+    "username": {
+      "description": "Nur nötig, wenn die Anmeldung für die TeddyCloud-Weboberfläche eingeschaltet ist."
+    },
+    "password": {
+      "description": "Nur nötig, wenn die Anmeldung für die TeddyCloud-Weboberfläche eingeschaltet ist."
+    },
+    "music_sources": {
+      "label": "Musikquellen für die Tonies",
+      "description": "Die Musikquellen, deren Musik und Podcasts auf Kreativ-Tonies kommen können. Leer lassen, um alle zu erlauben."
+    }
+  },
+  "manifest": {
+    "description": "Hörbücher aus deiner selbst gehosteten TeddyCloud (Toniebox), die Verbindung für den TeddyCloud CFW Player und eine Seite, um Musik und Podcasts auf Tonies zu bringen."
+  },
+  "errors": {
+    "login_failed": "Die Verbindung zu TeddyCloud unter {0} konnte nicht hergestellt werden. Überprüfe, ob die Server-URL das richtige Schema (http:// oder https://) und den richtigen Port enthält.",
+    "auth_required": "TeddyCloud unter {0} verlangt eine Anmeldung. Gib den Benutzernamen und das Passwort eines TeddyCloud-Benutzers ein.",
+    "invalid_credentials": "TeddyCloud unter {0} hat den Benutzernamen oder das Passwort abgelehnt.",
+    "login_rate_limited": "TeddyCloud unter {0} sperrt Anmeldungen nach zu vielen Fehlversuchen für eine Weile. Versuche es in 10 Minuten noch einmal.",
+    "unreachable": "TeddyCloud ist nicht erreichbar: {0}",
+    "no_tonies": "TeddyCloud kennt noch keinen Tonie. Lege zuerst einen Tonie auf eine Toniebox, die mit ihr verbunden ist.",
+    "no_tracks": "{0} hat nichts Abspielbares.",
+    "no_chapters": "{0} hätte keine Kapitel. Füge zuerst Titel hinzu.",
+    "too_many_chapters": "{0} hätte {1} Kapitel, ein Tonie fasst aber höchstens {2}.",
+    "saving": "{0} wird gerade gespeichert. Warte, bis das Speichern fertig ist.",
+    "draft_changed": "Der Entwurf wurde inzwischen geändert. Er zeigt jetzt den aktuellen Stand.",
+    "tempo_range": "Das Tempo muss zwischen 1,0 und {0} liegen.",
+    "not_a_track": "{0} ist kein Titel.",
+    "changed_elsewhere": "Der Inhalt von {0} wurde inzwischen woanders geändert. Prüfe den Entwurf und speichere erneut.",
+    "could_not_read": "{0} konnte nicht gelesen werden.",
+    "upload_failed": "TeddyCloud konnte den Inhalt nicht kodieren: {0}",
+    "assign_failed": "TeddyCloud konnte den Inhalt dem Tonie nicht zuweisen: {0}",
+    "save_failed": "Speichern fehlgeschlagen: {0}",
+    "choose_episodes": "{0} ist ein Podcast: Öffne ihn und füge seine Folgen hinzu.",
+    "not_usable": "Keine deiner Musikquellen hat {0}."
+  },
+  "menu_actions": {
+    "add": {
+      "label": "Zum Tonie hinzufügen"
+    }
+  },
+  "page": {
+    "label": "Tonies"
+  },
+  "config_actions": {
+    "added": "{0} Einträge zum Entwurf von {1} hinzugefügt. Prüfe und speichere ihn auf der Seite „Tonies“.",
+    "added_some": "{0} Einträge zum Entwurf von {1} hinzugefügt, {2} weggelassen, die keine deiner Musikquellen hat. Prüfe und speichere ihn auf der Seite „Tonies“."
+  },
+  "page_texts": {
+    "title": "Tonies",
+    "subtitle": "Bring Musik, Hörbücher und Podcast-Folgen über TeddyCloud auf deine Tonies. Änderungen bleiben im Entwurf, bis du speicherst.",
+    "refresh": "Neu aus TeddyCloud laden",
+    "connecting": "Verbinde mit TeddyCloud …",
+    "no_tonies": "TeddyCloud kennt noch keinen Tonie.",
+    "expired": "Diese Seite ist abgelaufen. Öffne sie wieder über das Hauptmenü von Music Assistant.",
+    "scroll_left": "Nach links blättern",
+    "scroll_right": "Nach rechts blättern",
+    "card": {
+      "converting": "wird umgewandelt",
+      "usage": "{0} von {1} min",
+      "length": "{0} min",
+      "saving": "speichert",
+      "failed": "fehlgeschlagen",
+      "changed": "geändert"
+    },
+    "library": {
+      "title": "Bibliothek",
+      "album": "Alben",
+      "playlist": "Playlists",
+      "artist": "Künstler",
+      "track": "Titel",
+      "search": "Bibliothek durchsuchen",
+      "back": "Zurück",
+      "add": "{0} zum Tonie hinzufügen",
+      "add_all": "Alle hinzufügen",
+      "empty": "Hier ist nichts",
+      "more": "Mehr laden",
+      "audiobook": "Hörbücher",
+      "podcast": "Podcasts",
+      "catalog": "In den Katalogen gefunden, nicht in deiner Bibliothek"
+    },
+    "draft": {
+      "capacity": "{0} von {1} min · {2} von {3} Kapiteln",
+      "length": "{0} · {1} von {2} Kapiteln",
+      "chapter": "Kapitel {0}",
+      "new": "neu",
+      "transcoding": "wird umgewandelt",
+      "empty": "Noch keine Kapitel. Füge Titel aus der Bibliothek hinzu.",
+      "discard": "Verwerfen",
+      "save": "Speichern",
+      "select": "{0} auswählen",
+      "move_up": "Nach oben",
+      "move_down": "Nach unten",
+      "rename": "Umbenennen",
+      "rename_title": "Kapitel umbenennen",
+      "remove": "Entfernen",
+      "cancel": "Abbrechen"
+    },
+    "selection": {
+      "all": "Alle auswählen",
+      "count": "{0} ausgewählt",
+      "hint": "Klick wählt aus, Strg fügt hinzu, Umschalt wählt einen Bereich"
+    },
+    "tempo": {
+      "label": "Tempo neuer Titel",
+      "normal": "normal",
+      "faster": "+{0} % schneller",
+      "fit": "Passt bei +{0} %",
+      "too_long": "Zu lang, selbst bei +{0} %"
+    },
+    "status": {
+      "queued": "Wartet auf das Speichern …",
+      "measuring": "Lese {0} von {1}: {2}",
+      "uploading": "Kodiere {0} von {1}: {2}",
+      "assigning": "Weise den Inhalt dem Tonie zu …",
+      "failed": "Speichern fehlgeschlagen: {0}",
+      "saved": "Gespeichert",
+      "changed": "Noch nicht gespeichert · {0} neu"
+    },
+    "toast": {
+      "added": "{0} Einträge zum Entwurf von {1} hinzugefügt",
+      "skipped": "{0} Einträge weggelassen, die keine deiner Musikquellen hat",
+      "discarded": "Änderungen verworfen",
+      "saving": "Speichern gestartet",
+      "saved": "Gespeichert. Die Toniebox lädt den Inhalt beim nächsten Abgleich: Box neu starten oder mit der Custom-Firmware ein Ohr 3 Sekunden halten, dann den Tonie auflegen.",
+      "refreshed": "Tonies neu geladen",
+      "conflict": "Der Entwurf wurde inzwischen woanders geändert. Er zeigt jetzt den aktuellen Stand."
+    },
+    "search_tonies": "Tonies suchen",
+    "no_match": "Kein Tonie passt zur Suche."
+  }
+}

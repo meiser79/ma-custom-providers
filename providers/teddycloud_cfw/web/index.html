@@ -1,0 +1,101 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tonies</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app" hidden>
+  <header class="top">
+    <div class="heading">
+      <h1><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5h2v2h6V5h2v2h2a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2h2z"/></svg><span data-t="title"></span></h1>
+      <p class="muted" data-t="subtitle"></p>
+    </div>
+    <input id="tonie-search" type="search" autocomplete="off" data-t-placeholder="search_tonies" data-t-label="search_tonies" hidden>
+    <button id="refresh" class="icon-btn" type="button" data-t-label="refresh">
+      <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.65 6.35A7.95 7.95 0 0 0 12 4a8 8 0 1 0 7.73 10h-2.08A6 6 0 1 1 12 6c1.66 0 3.14.69 4.22 1.78L13 11h7V4z"/></svg>
+    </button>
+  </header>
+
+  <div class="strip">
+    <button id="strip-left" class="strip-arrow left" type="button" data-t-label="scroll_left" hidden>‹</button>
+    <div id="tonies" class="strip-track" role="group" data-t-label="title"></div>
+    <button id="strip-right" class="strip-arrow right" type="button" data-t-label="scroll_right" hidden>›</button>
+  </div>
+
+  <main class="panels">
+    <section class="panel" id="library" data-t-label="library.title">
+      <div class="panel-head">
+        <div class="tabs" role="tablist">
+          <button type="button" role="tab" data-kind="album" data-t="library.album"></button>
+          <button type="button" role="tab" data-kind="playlist" data-t="library.playlist"></button>
+          <button type="button" role="tab" data-kind="artist" data-t="library.artist"></button>
+          <button type="button" role="tab" data-kind="track" data-t="library.track"></button>
+          <button type="button" role="tab" data-kind="audiobook" data-t="library.audiobook"></button>
+          <button type="button" role="tab" data-kind="podcast" data-t="library.podcast"></button>
+        </div>
+        <input id="search" type="search" autocomplete="off" data-t-placeholder="library.search">
+      </div>
+      <div class="path">
+        <button id="back" class="small-btn" type="button" data-t-label="library.back" hidden>‹</button>
+        <span id="path-label"></span>
+      </div>
+      <ul id="library-list" class="list"></ul>
+      <div class="panel-foot">
+        <span class="grow"></span>
+        <button id="add-all" class="btn primary" type="button" hidden>+ <span data-t="library.add_all"></span></button>
+      </div>
+    </section>
+
+    <section class="panel" id="draft">
+      <div class="panel-head">
+        <div class="draft-title">
+          <h2 id="tonie-name"></h2>
+          <span id="capacity" class="muted small"></span>
+        </div>
+        <div id="draft-bar" class="bar"></div>
+        <div id="tempo" class="tempo small" hidden>
+          <label for="tempo-select" data-t="tempo.label"></label>
+          <select id="tempo-select"></select>
+          <button id="tempo-fit" class="btn outline xs" type="button" hidden></button>
+          <span id="tempo-too-long" class="danger" hidden></span>
+        </div>
+      </div>
+      <div class="selection">
+        <input id="select-all" type="checkbox" data-t-label="selection.all">
+        <span id="selection-text" class="muted small grow"></span>
+        <button class="small-btn" type="button" data-action="up" data-t-label="draft.move_up">↑</button>
+        <button class="small-btn" type="button" data-action="down" data-t-label="draft.move_down">↓</button>
+        <button class="small-btn" type="button" data-action="rename" data-t-label="draft.rename">✎</button>
+        <button class="small-btn" type="button" data-action="remove" data-t-label="draft.remove">🗑</button>
+      </div>
+      <ul id="draft-list" class="list" tabindex="0" role="listbox" aria-multiselectable="true"></ul>
+      <div class="panel-foot">
+        <span id="status" class="muted small"></span>
+        <span class="grow"></span>
+        <button id="discard" class="btn outline" type="button" data-t="draft.discard"></button>
+        <button id="save" class="btn primary" type="button" data-t="draft.save"></button>
+      </div>
+    </section>
+  </main>
+</div>
+
+<p id="message" class="message"></p>
+
+<dialog id="rename-dialog">
+  <form method="dialog" id="rename-form">
+    <h3 data-t="draft.rename_title"></h3>
+    <input id="rename-input" maxlength="100" autocomplete="off">
+    <div class="dialog-buttons">
+      <button class="btn outline" type="button" id="rename-cancel" data-t="draft.cancel"></button>
+      <button class="btn primary" type="submit" value="ok" data-t="draft.rename"></button>
+    </div>
+  </form>
+</dialog>
+
+<div id="toasts" role="status" aria-live="polite"></div>
+<script src="app.js"></script>
+</body>
+</html>
